@@ -54,4 +54,4 @@ Lil Peep no solo creó música, sino que **dio voz a una generación** que se se
     </footer>
 </body>
 </html>
-![](https://i.pinimg.com/736x/65/c1/e9/65c1e951d8dcc3502ae61969c8de7b6d.jpg)
+![lil pp](https://i.pinimg.com/736x/65/c1/e9/65c1e951d8dcc3502ae61969c8de7b6d.jpg)
